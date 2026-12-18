@@ -19,7 +19,7 @@ source URL for every value.
 |---|---|---|
 | Football | **HNS** (hns.family, formerly hns-cff.hr), county football associations (ŽNS/NS, e.g. zns.hr) | County associations publish a weekly **glasilo / službeno glasilo** PDF with fixtures, club officials and often contacts; HNS Semafor lists clubs by competition. |
 | Sea sport fishing | **HSSRM** (hssrm.hr) | Club detail pages list address, e-mail, phone and president; the competition **kalendar** PDFs name organising clubs. |
-| Freshwater fishing | Hrvatski športsko-ribolovni savez and county fishing associations (županijski ŠR savezi) | Member ŠRD lists by county. |
+| Freshwater fishing | **ribolovni-savez.hr** (HŠRS; hsrs.hr is dead) and county fishing associations (županijski ŠR savezi) | Popis ovlaštenika (xlsx, filter out companies and institutions), county federation contacts, competition calendar xlsx. Member ŠRD lists are on county federation sites. |
 | Hunting | **Hrvatski lovački savez** (hls.com.hr) and county hunting associations (lovački savezi županija) | Lovačka društva are listed per county association. |
 | Chess | **HŠS** (hrvatski-sahovski-savez.hr), **sahovskiturniri.com**, chess-results.com | Tournament *raspis* documents (`Dokument.ashx?id=N` on HŠS-type sites) and chess-results "UploadData" attachments contain organiser e-mail and phone. |
 | Judo | judo.hr | Club directory by county. |
