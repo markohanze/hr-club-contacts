@@ -60,6 +60,19 @@ associations, with a source URL and a confidence level for every value.
    address or a personal mobile only when it is published as the club's
    official contact (e.g. tajnik on a kontakt page or in a raspis) and say so.
 
+## Learn from every run
+
+- **Before searching**, read `references/lessons.md`: it lists sources that
+  already proved good or dead per sport and county, and known pitfalls.
+- **Go one level down**: national federation → county federation → city/
+  municipal *zajednica sportskih udruga*. Small and village clubs are only on
+  the lower levels. County *Registar sportskih djelatnosti* PDFs list all clubs.
+- **Log competition sources on the way**: any calendar, raspis, najava or
+  tournament portal you meet goes to the competition-sources list (url, sport,
+  county, what it contains, how often, whether it shows organiser contact).
+- **After the run**, add a dated section to `references/lessons.md` with new
+  good sources, dead/blocked ones, and new pitfalls. Keep it concise.
+
 ## Rules
 
 - Public business/organisational contacts only. Never infer, guess or
@@ -77,3 +90,5 @@ associations, with a source URL and a confidence level for every value.
 - `scripts/extract_contacts.py` - stdlib-only extractor (Python 3.9+).
   Optional PDF text via `pdftotext` (poppler) or `pip install pypdf`.
 - `references/sources.md` - where to look, by sport and source type.
+- `references/lessons.md` - proven and dead sources per county/sport and
+  pitfalls from real runs; read first, update after every run.
